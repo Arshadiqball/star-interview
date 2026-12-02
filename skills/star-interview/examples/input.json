@@ -1,0 +1,5 @@
+{
+  "question": "Tell me about a time you fixed a broken report.",
+  "notes": "The report was 2 days late. I cut it to 1 day.",
+  "answer": "Situation: The weekly report was 2 days late. Task: Own the fix. Action: I rebuilt the query. Result: The report shipped in 1 day."
+}
